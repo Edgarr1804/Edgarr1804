@@ -1,7 +1,7 @@
 ### About Me
 I'm a Roblox Luau developer focused on building clean, reliable utility scripts, smooth animation/sync systems, and modern custom UI libraries (such as **VisionOSLib**).
 
-### Featured Project
+### Featured Projects
 * **EdgarUniversalV2** — A universal Roblox script built with a focus on performance, usability, and a polished interface.
 * **SwordBurst 2** - I updated feature from an OPENSOURCE script from Bluu.
 
