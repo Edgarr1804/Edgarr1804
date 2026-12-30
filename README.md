@@ -1,16 +1,53 @@
-### About Me
-I'm a Roblox Luau developer focused on building reliable utility scripts, smooth animation/sync systems, and modern custom UI libraries.
+<div align="center">
+
+# Edgar
+
+**Roblox Luau Developer · Custom UI Architecture · Sync & Utility Systems**
+
+![Luau](https://img.shields.io/badge/Luau-2D91FF?style=for-the-badge&logo=roblox&logoColor=white)
+![UI Design](https://img.shields.io/badge/UI-visionOS%20Glass-00E8FF?style=for-the-badge)
+![Commissions](https://img.shields.io/badge/Commissions-Open-18F5A0?style=for-the-badge)
+[![Discord](https://img.shields.io/badge/Discord-Contact%20Me-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/640119921392746502)
+
+</div>
+
+---
+
+### About
+
+Roblox Luau developer focused on high-craft client utility hubs, low-latency animation and player-sync engines, and custom visionOS-inspired interface frameworks. Built around clean state management, smooth spring physics, and reliable in-game performance.
+
+---
 
 ### Featured Projects
-* **EdgarUniversalV2** — A universal Roblox script built with a focus on performance, usability, and a polished interface.
-* **VisionOSLib** — A modern, custom Roblox UI library inspired by visionOS, featuring clean layouts, smooth animations, and glassmorphism styling.
-* **Rhythm System V3 AutoPlay** — A precision AutoPlay script built for Rhythm System V3, designed for accurate timing and consistent performance.
+
+| Project | Focus | Overview |
+| :--- | :--- | :--- |
+| [**EdgarUniversal V3**](https://github.com/Edgarr1804/EdgarUniversal) | Universal Utility Hub | Single-file Roblox client hub featuring a visionOS spring-glass interface, Dynamic Island, live Speaker Radar, Voice Chat Bypass, Spotlight command bar (`Ctrl+K`), and RTT-compensated FE player sync. |
+| **VisionOSLib** | Custom UI Framework | Lightweight Roblox UI library inspired by Apple visionOS, built with damped spring transitions, layered glassmorphism, dynamic accent theming, and bento card layouts. |
+| **Rhythm System V3 AutoPlay** | Precision Automation | Timing-accurate AutoPlay system built for Rhythm System V3, tuned for consistent hit registration and low overhead. |
+
+---
+
+### Core Focus
+
+- **Client & Utility Engineering** — Modular Luau systems, state persistence, connection hygiene, and responsive runtime loops.
+- **Interface & Motion Design** — Custom Roblox UI components, spring physics, glass/stroke depth, and tactile audio feedback.
+- **Animation & Sync Systems** — Smooth pose blending, frame-accurate timing, and latency-compensated character synchronization.
+
+---
 
 ### Services & Commissions
-I'm open to select commissions, including:
-* **Custom Scripting & UI Development** — Utility scripts, game systems, and modern interfaces.
-* **Game Security & Exploit Testing** — Finding exploits and vulnerabilities in your Roblox game so you can identify and patch them.
 
-Feel free to reach out directly on Discord to discuss your project.
+Open to select commissions and collaborations:
 
-[![Discord](https://img.shields.io/badge/Discord-Contact%20Me-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/640119921392746502)
+- **Custom Scripting & UI Development** — Utility hubs, game systems, animation/sync tooling, and custom visionOS-style interfaces.
+- **Game Security & Exploit Testing** — Auditing Roblox experiences for client/server vulnerabilities, remote abuse, and edge-case exploits with actionable patch recommendations.
+
+Reach out directly on Discord to discuss scope, timeline, and requirements.
+
+<div align="center">
+
+[![Discord](https://img.shields.io/badge/DM%20on%20Discord-Edgarr1804-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/640119921392746502)
+
+</div>
