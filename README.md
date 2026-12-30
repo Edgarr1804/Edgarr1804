@@ -4,11 +4,10 @@
 
 **Roblox Luau Developer · Custom UI Architecture · Sync & Utility Systems**
 
-![Luau](https://img.shields.io/badge/Luau-2D91FF?style=for-the-badge&logo=roblox&logoColor=white)
-![UI Design](https://img.shields.io/badge/UI-visionOS%20Glass-00E8FF?style=for-the-badge)
-![Commissions](https://img.shields.io/badge/Commissions-Open-18F5A0?style=for-the-badge)
-[![Discord](https://img.shields.io/badge/Discord-Contact%20Me-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/640119921392746502)
-
+![Luau](https://img.shields.io/badge/Luau-1D4ED8?style=for-the-badge&logo=roblox&logoColor=white)
+![UI Design](https://img.shields.io/badge/UI-visionOS%20Glass-0E7490?style=for-the-badge&labelColor=161B22)
+![Commissions](https://img.shields.io/badge/Commissions-Open-059669?style=for-the-badge&labelColor=161B22)
+[![Discord](https://img.shields.io/badge/Discord-Contact%20Me-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=161B22)](https://discord.com/users/640119921392746502)
 </div>
 
 ---
